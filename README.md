@@ -14,7 +14,7 @@
 
 ## About Me
 
-I'm a **Computer Science graduate** interested in **urban analytics, transportation planning, and spatial data science**. I use Python and geospatial technologies to investigate urban systems, analyze accessibility, and explore data-driven approaches to urban challenges, particularly in **Addis Ababa and other rapidly growing African cities**.
+I'm a Computer Science graduate interested in urban analytics, transportation planning, and spatial data science. I use Python and geospatial technologies to investigate urban systems, analyze accessibility, and explore data-driven approaches to urban challenges, particularly in Addis Ababa and other rapidly growing African cities.
 
 I also bring a background in **UI/UX design**, connecting computational analysis with human-centered digital products.
 
