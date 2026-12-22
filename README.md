@@ -16,10 +16,10 @@
 
 I'm a Computer Science graduate interested in urban analytics, transportation planning, and spatial data science. I use Python and geospatial technologies to investigate urban systems, analyze accessibility, and explore data-driven approaches to urban challenges, particularly in Addis Ababa and other rapidly growing African cities.
 
-I also bring a background in **UI/UX design**, connecting computational analysis with human-centered digital products.
+I also bring a background in UI/UX design, connecting computational analysis with human-centered digital products.
 
 **Education:** BSc in Computer Science, Microlink Information Technology College  
-**Academic distinction:** 3.94/4.00 CGPA · Very Great Distinction · Departmental Gold Medal
+**Academic distinction:** 3.94/4.00 CGPA · Very Great Distinction 
 
 ## Featured Projects
 
