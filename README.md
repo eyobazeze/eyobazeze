@@ -52,11 +52,12 @@ Designed civic-technology concepts addressing public transportation, housing, wa
 
 ## Tools & Technologies
 
-<div align="center">
+<div>
 
 <img src="https://skillicons.dev/icons?i=python,js,react,tailwind,postgres,figma,qgis,git,github,vscode&theme=dark"/>
 
 </div>
+
 
 | Geospatial & Data | Development | Design |
 |---|---|---|
