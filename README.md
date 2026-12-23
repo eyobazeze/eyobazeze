@@ -65,7 +65,7 @@ Designed civic-technology concepts addressing public transportation, housing, wa
 | Rasterio, NetworkX | SQL, Git, GitHub | Prototyping |
 | QGIS, Matplotlib | Vite, Vercel | UX Research |
 
-## 🔬 Research Interests
+## Research Interests
 
 - Urban and transportation analytics
 - Public transport and pedestrian accessibility
@@ -83,7 +83,7 @@ Designed civic-technology concepts addressing public transportation, housing, wa
 
 Interested in **urban analytics, transportation planning, geospatial data science, and smart cities**.
 
-<div align="center">
+<div>
 
 <a href="https://linkedin.com/in/eyobazeze">LinkedIn</a> · <a href="https://eyobazeze.medium.com">Medium</a> · <a href="https://x.com/EyobAzeze">X</a> · <a href="https://figma.com/@eyobazeze">Figma</a>
 
