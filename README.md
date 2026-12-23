@@ -23,7 +23,7 @@ I also bring a background in UI/UX design, connecting computational analysis wit
 
 ## Featured Projects
 
-### 🚌 Transit Accessibility Analysis, Addis Ababa
+### Transit Accessibility Analysis, Addis Ababa
 Combined OpenStreetMap transit data and WorldPop population estimates to investigate public transport proximity and spatial service gaps.
 
 - 75.4% of estimated residents within 500 m of a mapped transit stop (straight-line distance).
@@ -33,7 +33,7 @@ Combined OpenStreetMap transit data and WorldPop population estimates to investi
 
 [View Research Repository](https://github.com/eyobazeze/transit-accessibility-projects)
 
-### 🏥 Network Accessibility Analysis
+### Network Accessibility Analysis
 Used a pedestrian street network to investigate walking access to healthcare facilities and schools in Addis Ababa.
 
 - Approximately 71,880 network nodes.
@@ -43,14 +43,14 @@ Used a pedestrian street network to investigate walking access to healthcare fac
 
 [View Project](https://github.com/eyobazeze/network-accessibility-project)
 
-### 🎨 UI/UX & Smart City Design
+### UI/UX & Smart City Design
 Designed civic-technology concepts addressing public transportation, housing, walkability, zoning, and urban feedback in Addis Ababa.
 
 `Figma` `UI/UX` `Prototyping` `Civic Technology`
 
 [Explore Figma Portfolio](https://figma.com/@eyobazeze) · [Read Case Studies](https://eyobazeze.medium.com)
 
-## 🛠️ Tools & Technologies
+## Tools & Technologies
 
 <div align="center">
 
